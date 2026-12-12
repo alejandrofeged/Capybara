@@ -1,11 +1,11 @@
 <p align="center"><img src="assets/banner.svg" alt="Capybara TDA: where to cut a connected fuel bed" width="100%"></p>
 
 <p align="center">
-<img src="https://img.shields.io/badge/status-working%20code-B07D2B?style=flat-square" alt="Status: working code">
-<img src="https://img.shields.io/badge/topology-Python-B07D2B?style=flat-square" alt="Topology stage in Python">
-<img src="https://img.shields.io/badge/rasters-Earth%20Engine%20JavaScript-B07D2B?style=flat-square" alt="Raster stage in Earth Engine JavaScript">
-<a href="capybara-tda/LICENSE"><img src="https://img.shields.io/badge/license-MIT-B07D2B?style=flat-square" alt="MIT license"></a>
-<a href="https://github.com/alejandrofeged/capybara-ews"><img src="https://img.shields.io/badge/operational%20model-capybara--ews-B07D2B?style=flat-square" alt="Operational model: capybara-ews"></a>
+<img src="https://img.shields.io/badge/status-working%20code-000000?style=flat-square" alt="Status: working code">
+<img src="https://img.shields.io/badge/topology-Python-000000?style=flat-square" alt="Topology stage in Python">
+<img src="https://img.shields.io/badge/rasters-Earth%20Engine%20JavaScript-000000?style=flat-square" alt="Raster stage in Earth Engine JavaScript">
+<a href="capybara-tda/LICENSE"><img src="https://img.shields.io/badge/license-MIT-000000?style=flat-square" alt="MIT license"></a>
+<a href="https://github.com/alejandrofeged/capybara-ews"><img src="https://img.shields.io/badge/operational%20model-capybara--ews-000000?style=flat-square" alt="Operational model: capybara-ews"></a>
 </p>
 
 Most wildfire ignitions are human, and the small fires that dominate many landscapes fall below satellite detection, so this pipeline does not try to predict where a fire will start. It maps where the necessary conditions for fire co-occur now, combined by Liebig's law of the minimum, and then reads the shape of the connected fuel bed to rank where an intervention would break that connection. The same code has been run on three contrasting fire regimes: Bogotá, Colorado and Portugal.
@@ -125,3 +125,6 @@ Working research code: no tests, and the runs behind the cross-regime table are 
 ## License
 
 Code under the MIT License, see [`LICENSE`](LICENSE). Intervention-point outputs are released under CC BY 4.0.
+
+<p><img src="https://raw.githubusercontent.com/alejandrofeged/alejandrofeged/main/assets/remolinos-banda.jpg" alt="" width="100%"></p>
+<p align="center">Part of <a href="https://github.com/alejandrofeged">github.com/alejandrofeged</a> · <a href="https://alejandrofeged.netlify.app/">alejandrofeged.netlify.app</a></p>
